@@ -206,7 +206,7 @@ include __DIR__ . '/../includes/header.php';
           <small id="editLhpNote" style="display:none;margin-top:6px;color:#b45309;font-size:12px;"></small>
         </div>
         <div class="form-group"><label>Ngày thi (mm/dd/yyyy) *</label><input type="date" name="NgayThi" class="form-control" value="<?= e($editRow['NgayThi']) ?>" required></div>
-        <div class="form-group"><label>Giờ bắt đầu *</label><input type="time" name="GioBatDau" class="form-control" value="<?= e(substr($editRow['GioBatDau'], 0, 5)) ?>" required></div>
+        <div class="form-group"><label>Giờ bắt đầu thi *</label><input type="time" name="GioBatDau" class="form-control" value="<?= e(substr($editRow['GioBatDau'], 0, 5)) ?>" required></div>
         <div class="form-group"><label>Giờ kết thúc *</label><input type="time" name="GioKetThuc" class="form-control" value="<?= e(substr($editRow['GioKetThuc'], 0, 5)) ?>" required></div>
         <div class="form-group"><label>Phòng thi *</label><input type="text" name="PhongThi" class="form-control" value="<?= e($editRow['PhongThi']) ?>" required></div>
         <div class="form-group">

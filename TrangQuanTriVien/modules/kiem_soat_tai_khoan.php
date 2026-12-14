@@ -10,7 +10,7 @@ $nganhHocs = $pdo->query("SELECT MaNganh, TenNganh FROM NganhHoc ORDER BY TenNga
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $postAction = $_POST['post_action'] ?? '';
-
+// them tai khoan
     if ($postAction === 'add') {
         $username  = trim($_POST['TenDangNhap'] ?? '');
         $maSV      = $username;
@@ -68,9 +68,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                             ':matk'    => $newMaTK,
                         ]);
                     }
-
                     $pdo->commit();
-
                     $msg = ($vaiTro === 'SinhVien')
                         ? "Đã thêm thành công sinh viên \"{$hoTen}\" có mã sinh viên \"{$maSV}\"."
                         : "Đã thêm thành công tài khoản \"{$username}\".";
@@ -86,7 +84,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     } elseif ($postAction === 'update_role') {
         $id        = (int)($_POST['MaTK'] ?? 0);
         $trangThai = $_POST['TrangThai'] ?? 'HoatDong';
-
         $info = $pdo->prepare("SELECT HoTen, MaSV FROM SinhVien WHERE MaTK = :id LIMIT 1");
         $info->execute([':id' => $id]);
         $sv = $info->fetch();
