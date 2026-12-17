@@ -111,9 +111,9 @@ INSERT INTO TaiKhoan (TenDangNhap, MatKhauTK, VaiTro, TrangThai) VALUES
 ('4551050008', '1122', 'SinhVien', 'HoatDong'),
 ('4551050009', '2233', 'SinhVien', 'HoatDong'),
 ('4551050010', '3344', 'SinhVien', 'HoatDong'),
-('sv_4551050011', '4455', 'SinhVien', 'HoatDong'),
-('sv_4551050012', '123456', 'SinhVien', 'HoatDong'),
-('sv_4551050013', 'abc123', 'SinhVien', 'BiKhoa');
+('4551050011', '4455', 'SinhVien', 'HoatDong'),
+('4551050012', '123456', 'SinhVien', 'HoatDong'),
+('4551050013', 'abc123', 'SinhVien', 'BiKhoa');
 
 -- 3. SinhVien (10 sinh viên khớp MaTK 3..12)
 INSERT INTO SinhVien (MaSV, HoTen, MaNganh, MaTK) VALUES
